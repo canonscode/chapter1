@@ -1,0 +1,3 @@
+Halo bre!
+Ini adalah percobaan upload file menggunakan Node.js Stream.
+Kita sedang belajar pipeline.
